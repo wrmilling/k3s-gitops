@@ -10,7 +10,7 @@ spec:
       kind: HTTPRoute
       matchLabels:
         error-pages: enabled
-  compression:
+  compressor:
     - type: Zstd
     - type: Brotli
     - type: Gzip
