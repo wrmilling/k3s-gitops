@@ -33,7 +33,7 @@ spec:
             # renovate: datasource=docker depName=robustadev/kubewatch
             image:
               repository: docker.io/robustadev/kubewatch
-              tag: v2.16.1@sha256:0ca52cebc9dc6f79046bce42dd6c294f872e6c6d723d5ecaabdcf2f05c2b49f4
+              tag: v2.17.0@sha256:7dff42904216a292da2fac857a76e23c4d4f40be2df704f7e1f9d83e04b7d075
             env:
               KW_CONFIG: /config
             resources:
