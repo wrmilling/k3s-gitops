@@ -112,7 +112,7 @@ spec:
             image:
               repository: ghcr.io/techarohq/anubis
               pullPolicy: IfNotPresent
-              tag: v1.28.2@sha256:5fcbce70ee6168be5b226d19bec90111d0acd0daf13028fa06b044cf3ebbbd5f
+              tag: v1.29.0@sha256:cb7de96564da9b3f9de363af9f931ac7cb4cbc02243befc58387e31745b96e27
             env:
               BIND: ":8080"
               COOKIE_DOMAIN: "${SECRET_DOMAIN}"
