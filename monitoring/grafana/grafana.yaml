@@ -242,7 +242,7 @@ spec:
         k8s-system-api-server:
           # renovate: dashboardName="Kubernetes / System / API Server"
           gnetId: 15761
-          revision: 21
+          revision: 22
           datasource: Prometheus
         k8s-views-global:
           # renovate: dashboardName="Kubernetes / Views / Global"
