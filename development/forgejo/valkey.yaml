@@ -68,7 +68,7 @@ spec:
           metrics:
             image:
               repository: ghcr.io/oliver006/redis_exporter
-              tag: v1.97.0@sha256:f5f903fbe77571d455ede0453b084d6840bc62fc105efac001034421cab83b99
+              tag: v1.99.0@sha256:2c0cdc2452096b5af460d870e72fa6ee2ebb971780f443a616885685d2c0ebad
             env:
               REDIS_ADDR: redis://localhost:6379
               REDIS_PASSWORD: ${SECRET_FORGEJO_REDIS_PASSWORD}
