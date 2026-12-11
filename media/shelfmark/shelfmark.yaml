@@ -29,7 +29,7 @@ spec:
             image:
               repository: ghcr.io/calibrain/shelfmark-lite
               pullPolicy: IfNotPresent
-              tag: v1.7.0@sha256:b8bbc8ae26282c9cc765162719d2090142edf6c93c01c1eb430e51b1fa746ef2
+              tag: v1.8.0@sha256:3890c24eb882c68fdf531973b22d9cf96305009cf0e2bb8a158a9af4e873c13f
             command:
               - gunicorn
             args:
