@@ -71,7 +71,7 @@ spec:
           - name: all-queues
             image:
               repository: ghcr.io/glitch-soc/mastodon
-              tag: nightly@sha256:1faad6453c4e4cc9e597979f5a40b4c5b251eecc9fde8161ddda1ab34b599f2d
+              tag: nightly@sha256:7338944a756c6a9653a51eba97af6a7b090c921a9ec503077402353961e2bee2
             concurrency: 25
             replicas: 1
             resources:
@@ -92,7 +92,7 @@ spec:
           - name: pull-ingress
             image:
               repository: ghcr.io/glitch-soc/mastodon
-              tag: nightly@sha256:1faad6453c4e4cc9e597979f5a40b4c5b251eecc9fde8161ddda1ab34b599f2d
+              tag: nightly@sha256:7338944a756c6a9653a51eba97af6a7b090c921a9ec503077402353961e2bee2
             concurrency: 50
             replicas: 1
             resources:
@@ -115,7 +115,7 @@ spec:
       streaming:
         image:
           repository: ghcr.io/glitch-soc/mastodon-streaming
-          tag: nightly@sha256:0bb0c205c86042a840d6f014d7a3ee979153b28d343a4cbba9ec86cf5c42f78e
+          tag: nightly@sha256:841e2396389809192c9708fece9b70c969261f04ac2b93c1ab84b11b86995e91
         port: 4000
         resources:
           requests:
@@ -126,7 +126,7 @@ spec:
       web:
         image:
           repository: ghcr.io/glitch-soc/mastodon
-          tag: nightly@sha256:1faad6453c4e4cc9e597979f5a40b4c5b251eecc9fde8161ddda1ab34b599f2d
+          tag: nightly@sha256:7338944a756c6a9653a51eba97af6a7b090c921a9ec503077402353961e2bee2
         port: 3000
         resources:
           requests:
