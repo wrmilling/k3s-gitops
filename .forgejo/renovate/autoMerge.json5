@@ -6,6 +6,7 @@
       "automerge": true,
       "automergeType": "pr",
       "schedule": ["after 1am and before 5am"],
+      "minimumReleaseAge": "1 day",
       "matchUpdateTypes": ["digest"]
     }
   ]

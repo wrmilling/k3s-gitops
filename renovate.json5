@@ -30,7 +30,7 @@
     'prEditedNotification',
   ],
   rebaseWhen: 'auto',
-  minimumReleaseAge: '3 days',
+  minimumReleaseAge: '0 days',
   platformAutomerge: true,
   commitBodyTable: true,
   platformCommit: 'disabled',
@@ -46,6 +46,12 @@
       matchDatasources: ['docker'],
       matchPackageNames: ['ghcr.io/glitch-soc/mastodon'],
       pinDigests: false,
+    },
+    {
+      description: 'Rook-Ceph keeps a 3-day release-age wait; everything else updates immediately.',
+      matchDatasources: ['helm', 'docker', 'github-releases', 'github-tags'],
+      matchPackageNames: ['/rook.ceph/', '/rook/rook/', 'quay.io/ceph/ceph'],
+      minimumReleaseAge: '3 days',
     },
   ],
   'helm-values': {
