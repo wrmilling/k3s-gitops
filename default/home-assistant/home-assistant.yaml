@@ -88,7 +88,7 @@ spec:
           app:
             image:
               repository: ghcr.io/coder/code-server
-              tag: 4.145.2@sha256:09565f9e07f5624554e295e8bab0e2fec4a7c533eb3cff459ed6596a4d3d7c1c
+              tag: 4.150.0@sha256:7d9dc40e24bc3629179e3faf6902b3878b2947897e1c0ffa57e4f9b4fe201ceb
               pullPolicy: IfNotPresent
             env:
               TZ: "America/Chicago"
