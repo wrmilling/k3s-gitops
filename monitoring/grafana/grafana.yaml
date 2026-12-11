@@ -314,7 +314,7 @@ spec:
         vmagent:
           # renovate: dashboardName="VictoriaMetrics - vmagent"
           gnetId: 12683
-          revision: 43
+          revision: 45
           datasource: Prometheus
         vmalert:
           # renovate: dashboardName="VictoriaMetrics - vmalert"
