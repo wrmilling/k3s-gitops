@@ -29,7 +29,7 @@ spec:
             image:
               repository: ghcr.io/9001/copyparty-ac
               pullPolicy: IfNotPresent
-              tag: 1.20.26@sha256:7f77459160a4bf34fdca79f2965dff4f0c1d7069a3d9cdfb3632acb041dd2f6a
+              tag: 1.20.29@sha256:3cc53208941692a1b88a32f2b3e2e49923648ea1212a95fa7a4c68a9fdd1d08c
             env:
               TZ: America/Chicago
               PRTY_NO_TLS: 1
