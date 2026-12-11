@@ -29,7 +29,7 @@ spec:
             image:
               repository: ghcr.io/linuxserver/nzbget
               pullPolicy: IfNotPresent
-              tag: 26.3.20261113@sha256:17e13511d47b1439af19b7ef17d08c8643eb2a5f009b1d3f800b704ebe590218
+              tag: 26.3.20261204@sha256:4257ff027ce8974cca69a5d8dc7fb562a54c041953b133537569b025b83fd250
             env:
               TZ: America/Chicago
               PUID: 1000
