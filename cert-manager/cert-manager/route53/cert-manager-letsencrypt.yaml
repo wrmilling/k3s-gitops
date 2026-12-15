@@ -47,6 +47,10 @@ metadata:
   namespace: cert-manager
 spec:
   secretName: acme-crt-secret
+  privateKey:
+    algorithm: ECDSA
+    size: 384
+    rotationPolicy: Always
   issuerRef:
     name: letsencrypt-prod
     kind: ClusterIssuer
