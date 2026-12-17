@@ -18,7 +18,7 @@ spec:
     spec:
       containers:
         - name: openldap
-          image: ghcr.io/vegardit/openldap:2.6.10@sha256:d69fcff3cd3347bf4c758bcd2775e41039b1ef733acb0dbdae435e486b025bc7 
+          image: ghcr.io/vegardit/openldap:2.6.10@sha256:110b418aa7e792f362e8f751e160d5be87c6b2f3ec0401edf57637d2acef7ec8 
           imagePullPolicy: "Always"
           env:
             - name: LDAP_INIT_ORG_DN
