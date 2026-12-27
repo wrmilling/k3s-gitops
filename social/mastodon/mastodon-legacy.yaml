@@ -10,7 +10,7 @@ spec:
   chart:
     spec:
       chart: mastodon
-      version: 6.10.9
+      version: 6.10.10
       sourceRef:
         kind: HelmRepository
         name: wrmilling-charts
