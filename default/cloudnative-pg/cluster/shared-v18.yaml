@@ -40,6 +40,10 @@ spec:
       wal:
         compression: bzip2
         maxParallel: 4
+      data:
+        compression: snappy
+        additionalCommandArgs:
+          - "--read-timeout=600"
       destinationPath: s3://postgresql/
       endpointURL: http://garage.kube-system.svc:3900
       serverName: shared-v18
